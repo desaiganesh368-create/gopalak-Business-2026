@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabari Ganesh — Gopalak Business Summit 2026 Pocket Kit</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --navy: #0f2547;
+      --navy-deep: #09172e;
+      --blue: #1d4ed8;
+      --emerald: #059669;
+    }
+    body {
+      font-family: 'Inter', 'Noto Sans Gujarati', system-ui, -apple-system, sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .navy-grad {
+      background: linear-gradient(135deg, #0b1b36 0%, #16376b 65%, #0f2547 100%);
+    }
+    .tab-active {
+      background-color: #0f2547;
+      color: #ffffff;
+      box-shadow: 0 2px 8px rgba(15, 37, 71, 0.2);
+    }
+    .tab-idle {
+      background-color: #ffffff;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+    }
+    .tab-idle:hover {
+      background-color: #f8fafc;
+      color: #0f2547;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f2547;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 50;
+      box-shadow: 0 8px 24px rgba(15, 37, 71, 0.25);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-14">
+
+  <!-- Top Header -->
+  <header class="navy-grad text-white sticky top-0 z-30 shadow-md">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+          <span class="text-xs font-semibold tracking-wide text-emerald-300 uppercase" data-i18n="eventBadge">Gopalak Business Summit 2026</span>
+        </div>
+        <h1 class="text-lg font-extrabold leading-tight">Rabari Ganesh</h1>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <div class="inline-flex rounded-lg bg-white/10 p-0.5 border border-white/20" role="group" aria-label="Language">
+          <button id="btnLangEn" type="button" class="px-2.5 py-1 text-xs font-bold rounded-md bg-emerald-500 text-white transition">EN</button>
+          <button id="btnLangGu" type="button" class="px-2.5 py-1 text-xs font-bold rounded-md text-blue-100 hover:text-white transition">ગુજરાતી</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="bg-slate-100 border-b border-slate-200">
+      <div class="max-w-3xl mx-auto px-3 py-2 grid grid-cols-4 gap-1.5">
+        <button id="tabBtnCard" type="button" class="tab-active py-2 px-2 rounded-lg text-xs sm:text-sm font-bold text-center transition" data-i18n="tabCard">Card</button>
+        <button id="tabBtnDemos" type="button" class="tab-idle py-2 px-2 rounded-lg text-xs sm:text-sm font-bold text-center transition" data-i18n="tabDemos">Live Demos</button>
+        <button id="tabBtnPlaybook" type="button" class="tab-idle py-2 px-2 rounded-lg text-xs sm:text-sm font-bold text-center transition" data-i18n="tabPlaybook">Playbook</button>
+        <button id="tabBtnFollowup" type="button" class="tab-idle py-2 px-2 rounded-lg text-xs sm:text-sm font-bold text-center transition" data-i18n="tabFollowup">Follow-Up</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 pt-5 space-y-5">
+
+    <!-- ==================== TAB 1: DIGITAL CARD ==================== -->
+    <section id="panelCard" class="space-y-5">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="navy-grad p-5 text-white">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="inline-block text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 px-2.5 py-0.5 rounded-full mb-2">Deesa, Banaskantha</span>
+              <h2 class="text-2xl font-extrabold">Rabari Ganesh</h2>
+              <p class="text-sm text-blue-100 mt-1" data-i18n="roleLine">Digital &amp; Business Growth Freelancer — Websites, Google Maps, Logos, Social Media &amp; WhatsApp Automation</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="https://wa.me/916355684592?text=Namaste%20Ganeshbhai%2C%20met%20you%20at%20Gopalak%20Business%20Summit%202026!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-sm font-bold shadow-sm transition" data-i18n="waBtn">WhatsApp Now</a>
+              <a href="tel:+916355684592" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold transition" data-i18n="callBtn">Call</a>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-white/15 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-blue-100">
+            <a href="mailto:desaiganesh368@gmail.com" class="hover:text-white underline decoration-blue-400/60">Email: desaiganesh368@gmail.com</a>
+            <a href="https://instagram.com/gvdesai7" target="_blank" rel="noopener noreferrer" class="hover:text-white underline decoration-blue-400/60">Instagram: @gvdesai7</a>
+            <a href="https://github.com/desaiganesh368-create" target="_blank" rel="noopener noreferrer" class="hover:text-white underline decoration-blue-400/60">GitHub: desaiganesh368-create</a>
+            <span>Phone: +91 6355684592</span>
+          </div>
+        </div>
+
+        <!-- Real Scannable QR Switcher -->
+        <div class="p-5 bg-white">
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+            <h3 class="text-sm font-extrabold text-slate-900" data-i18n="qrHeading">Instant Scan QR (Show to Stall Owners)</h3>
+            <div class="inline-flex rounded-lg bg-slate-100 p-0.5 border border-slate-200">
+              <button id="btnQrWa" type="button" class="px-3 py-1 text-xs font-bold rounded-md bg-emerald-600 text-white transition">WhatsApp QR</button>
+              <button id="btnQrVcard" type="button" class="px-3 py-1 text-xs font-bold rounded-md text-slate-600 hover:text-slate-900 transition">Save Contact QR</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center gap-5 bg-slate-50 border border-slate-200 rounded-xl p-4">
+            <div class="bg-white p-2.5 rounded-xl border border-slate-200 shadow-xs shrink-0">
+              <img id="qrImgDisplay" src="data:image/png;base64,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" alt="Scannable QR Code" class="w-40 h-40 object-contain">
+            </div>
+            <div class="text-center sm:text-left space-y-1.5">
+              <div id="qrTitle" class="text-base font-extrabold text-slate-900">Scan to Chat on WhatsApp</div>
+              <p id="qrDesc" class="text-sm text-slate-600">Opens a direct WhatsApp chat with +91 6355684592 and a pre-filled Gopalak Business Summit greeting. Works on any phone camera.</p>
+              <div class="pt-1">
+                <a href="https://docs.google.com/spreadsheets/d/1h63RrEeOD9L0wvsI19YUxrBCpITNmyZUPuLD73yQtew/edit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-blue-700 hover:text-blue-900 underline" data-i18n="openSheetLink">Open Real Google Sheet Lead Tracker &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Tier Service Menu -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 space-y-4">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900" data-i18n="menuTitle">3-Tier Service Menu (Stall-Owner Friendly)</h3>
+          <p class="text-xs text-slate-500 mt-0.5" data-i18n="menuSub">Always start with a Quick Win to build trust, then upgrade to Growth Pack or Custom Tech.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 space-y-2">
+            <span class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-emerald-600 text-white">1. Quick Win</span>
+            <h4 class="font-extrabold text-slate-900 text-sm" data-i18n="tier1Name">Google &amp; Brand Starter</h4>
+            <p class="text-xs text-slate-700 leading-relaxed" data-i18n="tier1Desc">Google Business Profile &amp; Maps setup, logo &amp; festival poster design, Instagram &amp; Facebook page setup and posting.</p>
+            <div class="text-xs font-semibold text-emerald-800 pt-1" data-i18n="tier1Best">Best for: New stalls, local shops, dairy/agro, food vendors</div>
+          </div>
+
+          <div class="rounded-xl border border-blue-200 bg-blue-50/60 p-4 space-y-2">
+            <span class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-700 text-white">2. Growth Pack</span>
+            <h4 class="font-extrabold text-slate-900 text-sm" data-i18n="tier2Name">Online Store &amp; Auto-Leads</h4>
+            <p class="text-xs text-slate-700 leading-relaxed" data-i18n="tier2Desc">Lightweight e-commerce website (catalog + WhatsApp/UPI order flow), UI/UX redesign, WhatsApp &amp; lead automation.</p>
+            <div class="text-xs font-semibold text-blue-900 pt-1" data-i18n="tier2Best">Best for: Clothing, handicrafts, wholesale dealers, D2C</div>
+          </div>
+
+          <div class="rounded-xl border border-slate-300 bg-slate-50 p-4 space-y-2">
+            <span class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-full bg-slate-900 text-white">3. Custom Tech</span>
+            <h4 class="font-extrabold text-slate-900 text-sm" data-i18n="tier3Name">Smart Business Systems</h4>
+            <p class="text-xs text-slate-700 leading-relaxed" data-i18n="tier3Desc">Custom SaaS web apps, inventory/order dashboards, microservices, API &amp; workflow automation.</p>
+            <div class="text-xs font-semibold text-slate-800 pt-1" data-i18n="tier3Best">Best for: Factories, distributors, multi-branch businesses</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: LIVE DEMOS ==================== -->
+    <section id="panelDemos" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4">
+        <p class="text-xs font-bold text-slate-500 uppercase tracking-wide mb-2.5" data-i18n="demoPrompt">Tap a live preview to show a stall owner on your phone:</p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <button id="demoBtnWeb" type="button" class="tab-active py-2 px-2.5 rounded-xl text-xs font-bold transition">1. Website</button>
+          <button id="demoBtnBrand" type="button" class="tab-idle py-2 px-2.5 rounded-xl text-xs font-bold transition">2. Logo &amp; Poster</button>
+          <button id="demoBtnMaps" type="button" class="tab-idle py-2 px-2.5 rounded-xl text-xs font-bold transition">3. Google Maps</button>
+          <button id="demoBtnWa" type="button" class="tab-idle py-2 px-2.5 rounded-xl text-xs font-bold transition">4. WhatsApp Bot</button>
+        </div>
+      </div>
+
+      <!-- Demo 1: Interactive Lightweight E-commerce Preview -->
+      <div id="demoPaneWeb" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="bg-slate-100 px-4 py-2 border-b border-slate-200 flex items-center justify-between text-xs text-slate-600 font-semibold">
+          <span>shreebanasdairy.in (Live Mobile Demo)</span>
+          <span class="text-emerald-700 font-bold">Zero Heavy Backend</span>
+        </div>
+        <div class="p-4 space-y-4">
+          <div class="navy-grad rounded-xl p-4 text-white">
+            <div class="text-xs text-emerald-300 font-bold">DEESA &bull; BANASKANTHA</div>
+            <h3 class="text-lg font-extrabold mt-0.5">Shree Banas Pure Dairy &amp; Agro</h3>
+            <p class="text-xs text-blue-100 mt-1">Direct farm-fresh Gir Ghee &amp; spices. Tap any product to send a ready order on WhatsApp.</p>
+          </div>
+
+          <div class="flex gap-2">
+            <button id="catAll" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-700 text-white">All</button>
+            <button id="catDairy" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">Dairy</button>
+            <button id="catAgro" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">Agro &amp; Spices</button>
+          </div>
+
+          <div id="demoProductGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+      </div>
+
+      <!-- Demo 2: Logo & Poster Set -->
+      <div id="demoPaneBrand" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-5 space-y-4">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="text-base font-extrabold text-slate-900">Logo &amp; Social Media Poster Preview</h3>
+          <div class="flex gap-1.5">
+            <button id="brandStyle1" type="button" class="px-3 py-1 rounded-lg text-xs font-bold bg-slate-900 text-white">Dairy / Agro</button>
+            <button id="brandStyle2" type="button" class="px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-700">Clothing / Retail</button>
+          </div>
+        </div>
+        <div id="brandShowcaseBox" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+      </div>
+
+      <!-- Demo 3: Google Maps Before / After -->
+      <div id="demoPaneMaps" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-5 space-y-4">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h3 class="text-base font-extrabold text-slate-900">Google Maps Profile: Before vs. After</h3>
+          <div class="inline-flex rounded-lg bg-slate-100 p-0.5 border border-slate-200">
+            <button id="mapsBeforeBtn" type="button" class="px-3 py-1.5 text-xs font-bold rounded-md text-slate-600">Before</button>
+            <button id="mapsAfterBtn" type="button" class="px-3 py-1.5 text-xs font-bold rounded-md bg-emerald-600 text-white">After Optimization</button>
+          </div>
+        </div>
+        <div id="mapsPreviewCard"></div>
+      </div>
+
+      <!-- Demo 4: Interactive WhatsApp Auto-Reply Bot -->
+      <div id="demoPaneWa" class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="bg-emerald-700 text-white px-4 py-3 flex items-center justify-between">
+          <div>
+            <div class="text-sm font-extrabold">Business WhatsApp Auto-Reply Demo</div>
+            <div class="text-xs text-emerald-100">Tap 1, 2, or 3 below to see instant replies</div>
+          </div>
+          <button id="waResetBtn" type="button" class="text-xs bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded-lg font-bold">Reset</button>
+        </div>
+        <div id="waChatLog" class="p-4 bg-emerald-50/50 space-y-2.5 min-h-[220px] max-h-[320px] overflow-y-auto text-sm"></div>
+        <div class="p-3 bg-white border-t border-slate-200 flex flex-wrap gap-2">
+          <button id="waOpt1" type="button" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition">Reply "1" (Catalog &amp; Rates)</button>
+          <button id="waOpt2" type="button" class="px-3 py-2 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-xs font-bold transition">Reply "2" (Shop Location)</button>
+          <button id="waOpt3" type="button" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-bold transition">Reply "3" (Bulk Order)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: SUMMIT PLAYBOOK ==================== -->
+    <section id="panelPlaybook" class="hidden space-y-4">
+      <!-- Real Google Sheet CTA -->
+      <div class="navy-grad text-white rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <div class="text-xs font-bold text-emerald-300 uppercase">Phase C &bull; Real Lead Capture</div>
+          <div class="text-base font-extrabold">Log Every Stall in 30 Seconds</div>
+          <p class="text-xs text-blue-100 mt-0.5">Saved directly to your Google Drive Sheet — never lost across phones.</p>
+        </div>
+        <a href="https://docs.google.com/spreadsheets/d/1h63RrEeOD9L0wvsI19YUxrBCpITNmyZUPuLD73yQtew/edit" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs sm:text-sm font-bold shadow-sm transition">Open Google Sheet Tracker</a>
+      </div>
+
+      <!-- Prep Checklist (Dec 25) -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-base font-extrabold text-slate-900" data-i18n="prepTitle">Prep &amp; Carry Checklist (Ready for Dec 26)</h3>
+          <span id="prepProgress" class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">0 / 6</span>
+        </div>
+        <div id="prepList" class="space-y-2 text-sm"></div>
+      </div>
+
+      <!-- Phase A & B Scripts -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 space-y-4">
+        <h3 class="text-base font-extrabold text-slate-900" data-i18n="phaseATitle">Phase A: First 60 Minutes — Floor Scout (No Pitching)</h3>
+        <ul class="list-disc pl-5 text-sm text-slate-700 space-y-1.5">
+          <li data-i18n="scout1">Walk the entire venue once without pitching. Spot busy stalls (good cash flow) and established distributors (Custom Tech / SaaS prospects).</li>
+          <li data-i18n="scout2">Look for visible gaps: no Google Maps QR on counter, blurry banner/logo, no website URL on visiting card, manual order book.</li>
+          <li data-i18n="scout3">Snap a quick photo of interesting visiting cards or stall banners so you remember exact names later.</li>
+        </ul>
+
+        <hr class="border-slate-200">
+
+        <h3 class="text-base font-extrabold text-slate-900" data-i18n="phaseBTitle">Phase B: 4-Step Value-First Conversation (3–5 Min / Stall)</h3>
+        <div id="scriptSteps" class="space-y-3"></div>
+      </div>
+
+      <!-- 3 Instant Free Tips -->
+      <div class="bg-emerald-50 rounded-2xl border border-emerald-200 p-5 space-y-2.5">
+        <h3 class="text-base font-extrabold text-emerald-950" data-i18n="tipsTitle">3 Instant Free Tips to Give On the Spot</h3>
+        <ol class="list-decimal pl-5 text-sm text-emerald-950 space-y-2">
+          <li data-i18n="tip1"><strong>Counter Google Review QR:</strong> Put a printed Google Review QR on the stall table so visitors leave a 5-star review in 15 seconds.</li>
+          <li data-i18n="tip2"><strong>WhatsApp Business Quick-Reply Catalog:</strong> Save your top 5 products + prices so anyone who messages "Hi" gets instant details automatically.</li>
+          <li data-i18n="tip3"><strong>1-Question Visitor Follow-Up:</strong> Before a visitor leaves, ask: "Should I send our latest rate list on WhatsApp?" to capture their number naturally.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: FOLLOW-UP BUILDER ==================== -->
+    <section id="panelFollowup" class="hidden space-y-4">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 space-y-4">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900" data-i18n="fuTitle">WhatsApp Follow-Up Builder (Dec 28 – Jan 2)</h3>
+          <p class="text-xs text-slate-500 mt-0.5" data-i18n="fuSub">Fill the stall details below to generate a direct WhatsApp link (no blocked popups) or copy the message in 1 tap.</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2">
+          <button id="fuBtn24" type="button" class="tab-active py-2 px-2 rounded-xl text-xs font-bold transition">24h (Dec 28)</button>
+          <button id="fuBtn3" type="button" class="tab-idle py-2 px-2 rounded-xl text-xs font-bold transition">Day 3 (Dec 30)</button>
+          <button id="fuBtn7" type="button" class="tab-idle py-2 px-2 rounded-xl text-xs font-bold transition">Day 7 (Jan 2)</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="inName" class="block text-xs font-bold text-slate-700 mb-1">Owner Name</label>
+            <input id="inName" type="text" placeholder="e.g. Rameshbhai" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-blue-600">
+          </div>
+          <div>
+            <label for="inBiz" class="block text-xs font-bold text-slate-700 mb-1">Stall / Business Name</label>
+            <input id="inBiz" type="text" placeholder="e.g. Patel Agro Traders" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-blue-600">
+          </div>
+          <div>
+            <label for="inPhone" class="block text-xs font-bold text-slate-700 mb-1">Their WhatsApp Number (10 digits)</label>
+            <input id="inPhone" type="tel" placeholder="e.g. 9876543210" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-blue-600">
+          </div>
+          <div>
+            <label for="inService" class="block text-xs font-bold text-slate-700 mb-1">Service / Gap Spotted</label>
+            <select id="inService" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm bg-white focus:outline-none focus:border-blue-600">
+              <option value="Google Maps &amp; Reviews">Google Maps &amp; Reviews</option>
+              <option value="Logo &amp; Instagram/Facebook">Logo &amp; Instagram/Facebook</option>
+              <option value="Lightweight Website &amp; Catalog">Lightweight Website &amp; Catalog</option>
+              <option value="WhatsApp Auto-Reply Automation">WhatsApp Auto-Reply Automation</option>
+              <option value="Custom Business Software / Dashboard">Custom Business Software / Dashboard</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="inDetail" class="block text-xs font-bold text-slate-700 mb-1">1 Specific Detail / Free Tip (Optional)</label>
+            <input id="inDetail" type="text" placeholder="e.g. adding a Google Review QR stand on your counter" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:border-blue-600">
+          </div>
+        </div>
+
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-emerald-900 uppercase">Ready-to-Send WhatsApp Message</span>
+            <span id="fuLangTag" class="text-xs font-bold text-emerald-700">English</span>
+          </div>
+          <pre id="fuPreview" class="whitespace-pre-wrap font-sans text-sm text-slate-800 leading-relaxed"></pre>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a id="fuWaDirectLink" href="https://wa.me/916355684592" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition">Open in WhatsApp</a>
+            <button id="fuCopyBtn" type="button" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold transition">Copy Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Copied!</div>
+
+  <script>
+    const QR_WA = "data:image/png;base64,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";
+    const QR_VCARD = "data:image/png;base64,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";
+
+    let state = {
+      lang: "en",
+      tab: "card",
+      qrMode: "wa",
+      demoTab: "web",
+      webCat: "all",
+      brandStyle: 1,
+      mapsMode: "after",
+      fuDay: "24",
+      prepChecked: [false, false, false, false, false, false]
+    };
+
+    const I18N = {
+      en: {
+        eventBadge: "Gopalak Business Summit 2026",
+        tabCard: "Card",
+        tabDemos: "Live Demos",
+        tabPlaybook: "Playbook",
+        tabFollowup: "Follow-Up",
+        roleLine: "Digital & Business Growth Freelancer — Websites, Google Maps, Logos, Social Media & WhatsApp Automation",
+        waBtn: "WhatsApp Now",
+        callBtn: "Call",
+        qrHeading: "Instant Scan QR (Show to Stall Owners)",
+        openSheetLink: "Open Real Google Sheet Lead Tracker →",
+        menuTitle: "3-Tier Service Menu (Stall-Owner Friendly)",
+        menuSub: "Always start with a Quick Win to build trust, then upgrade to Growth Pack or Custom Tech.",
+        tier1Name: "Google & Brand Starter",
+        tier1Desc: "Google Business Profile & Maps setup, logo & festival poster design, Instagram & Facebook page setup and posting.",
+        tier1Best: "Best for: New stalls, local shops, dairy/agro, food vendors",
+        tier2Name: "Online Store & Auto-Leads",
+        tier2Desc: "Lightweight e-commerce website (catalog + WhatsApp/UPI order flow), UI/UX redesign, WhatsApp & lead automation.",
+        tier2Best: "Best for: Clothing, handicrafts, wholesale dealers, D2C",
+        tier3Name: "Smart Business Systems",
+        tier3Desc: "Custom SaaS web apps, inventory/order dashboards, microservices, API & workflow automation.",
+        tier3Best: "Best for: Factories, distributors, multi-branch businesses",
+        demoPrompt: "Tap a live preview to show a stall owner on your phone:",
+        prepTitle: "Prep & Carry Checklist (Ready for Dec 26)",
+        phaseATitle: "Phase A: First 60 Minutes — Floor Scout (No Pitching)",
+        scout1: "Walk the entire venue once without pitching. Spot busy stalls (good cash flow) and established distributors (Custom Tech / SaaS prospects).",
+        scout2: "Look for visible gaps: no Google Maps QR on counter, blurry banner/logo, no website URL on visiting card, manual order book.",
+        scout3: "Snap a quick photo of interesting visiting cards or stall banners so you remember exact names later.",
+        phaseBTitle: "Phase B: 4-Step Value-First Conversation (3–5 Min / Stall)",
+        tipsTitle: "3 Instant Free Tips to Give On the Spot",
+        tip1: "Counter Google Review QR: Put a printed Google Review QR on the stall table so visitors leave a 5-star review in 15 seconds.",
+        tip2: "WhatsApp Business Quick-Reply Catalog: Save your top 5 products + prices so anyone who messages 'Hi' gets instant details automatically.",
+        tip3: "1-Question Visitor Follow-Up: Before a visitor leaves, ask: 'Should I send our latest rate list on WhatsApp?' to capture their number naturally.",
+        fuTitle: "WhatsApp Follow-Up Builder (Dec 28 – Jan 2)",
+        fuSub: "Fill the stall details below to generate a direct WhatsApp link (no blocked popups) or copy the message in 1 tap."
+      },
+      gu: {
+        eventBadge: "ગોપાલક બિઝનેસ સમિટ 2026",
+        tabCard: "કાર્ડ",
+        tabDemos: "લાઇવ ડેમો",
+        tabPlaybook: "પ્લેબુક",
+        tabFollowup: "ફોલો-અપ",
+        roleLine: "ડિજિટલ અને બિઝનેસ ગ્રોથ ફ્રીલાન્સર — વેબસાઇટ, ગૂગલ મેપ્સ, લોગો, સોશિયલ મીડિયા અને WhatsApp ઓટોમેશન",
+        waBtn: "WhatsApp કરો",
+        callBtn: "કોલ કરો",
+        qrHeading: "ઇન્સ્ટન્ટ સ્કેન QR (સ્ટોલ માલિકને બતાવો)",
+        openSheetLink: "રિયલ ગૂગલ શીટ લીડ ટ્રેકર ખોલો →",
+        menuTitle: "3-ટિયર સર્વિસ મેનુ (સ્ટોલ માલિક માટે સરળ)",
+        menuSub: "હંમેશા Quick Win થી શરૂઆત કરો જેથી વિશ્વાસ બને, પછી Growth Pack કે Custom Tech આપો.",
+        tier1Name: "ગૂગલ અને બ્રાન્ડ સ્ટાર્ટર",
+        tier1Desc: "ગૂગલ બિઝનેસ પ્રોફાઇલ અને મેપ્સ સેટઅપ, લોગો અને ફેસ્ટિવલ પોસ્ટર ડિઝાઇન, ઇન્સ્ટાગ્રામ/ફેસબુક પેજ મેનેજમેન્ટ.",
+        tier1Best: "શ્રેષ્ઠ: નવા સ્ટોલ, લોકલ દુકાન, ડેરી/એગ્રો, ફૂડ વેન્ડર્સ",
+        tier2Name: "ઓનલાઇન સ્ટોર અને ઓટો-લીડ્સ",
+        tier2Desc: "લાઇટવેઇટ ઇ-કોમર્સ વેબસાઇટ (કેટલોગ + WhatsApp/UPI ઓર્ડર), UI/UX ડિઝાઇન અને WhatsApp ઓટો-રિપ્લાય.",
+        tier2Best: "શ્રેષ્ઠ: કપડાં, હેન્ડીક્રાફ્ટ, હોલસેલ વેપારી, D2C બ્રાન્ડ",
+        tier3Name: "સ્માર્ટ બિઝનેસ સિસ્ટમ્સ",
+        tier3Desc: "કસ્ટમ SaaS વેબ એપ્સ, સ્ટોક/ઓર્ડર ડેશબોર્ડ, માઇક્રોસર્વિસ અને વર્કફ્લો ઓટોમેશન.",
+        tier3Best: "શ્રેષ્ઠ: ફેક્ટરી, ડિસ્ટ્રિબ્યુટર્સ, મોટા વેપારીઓ",
+        demoPrompt: "સ્ટોલ માલિકને ફોન પર લાઇવ ડેમો બતાવવા ટેપ કરો:",
+        prepTitle: "તૈયારી અને સાથે રાખવાની વસ્તુઓ (26 ડિસેમ્બર માટે)",
+        phaseATitle: "ફેઝ A: પ્રથમ 60 મિનિટ — ફ્લોર સ્કાઉટ (પિચ કર્યા વગર)",
+        scout1: "પહેલાં આખા એક્ઝિબિશનમાં પિચ કર્યા વગર ફરી લો. ભીડવાળા સ્ટોલ અને મોટા ડિસ્ટ્રિબ્યુટર્સ નોંધી લો.",
+        scout2: "ખામીઓ જુઓ: કાઉન્ટર પર ગૂગલ મેપ્સ QR નથી, લોગો/બેનર ઝાંખું છે, વિઝિટિંગ કાર્ડ પર વેબસાઇટ નથી.",
+        scout3: "સારા સ્ટોલના વિઝિટિંગ કાર્ડ અથવા બેનરનો ફોટો પાડી લો જેથી નામ યાદ રહે.",
+        phaseBTitle: "ફેઝ B: 4-સ્ટેપ વેલ્યુ-ફર્સ્ટ વાતચીત (3–5 મિનિટ / સ્ટોલ)",
+        tipsTitle: "સ્ટોલ પર તરત આપવા માટે 3 ફ્રી ટિપ્સ",
+        tip1: "કાઉન્ટર ગૂગલ રિવ્યુ QR: સ્ટોલ ટેબલ પર ગૂગલ રિવ્યુ QR મૂકો જેથી મુલાકાતી 15 સેકન્ડમાં 5-સ્ટાર રિવ્યુ આપે.",
+        tip2: "WhatsApp બિઝનેસ ક્વિક-રિપ્લાય કેટલોગ: ટોપ 5 પ્રોડક્ટ અને ભાવ સેવ રાખો જેથી 'Hi' આવતા જ ઓટો-રિપ્લાય જાય.",
+        tip3: "1-પ્રશ્ન વિઝિટર ફોલો-અપ: મુલાકાતી જાય તે પહેલાં પૂછો: 'શું હું અમારું લેટેસ્ટ રેટ લિસ્ટ WhatsApp પર મોકલું?'",
+        fuTitle: "WhatsApp ફોલો-અપ બિલ્ડર (28 ડિસે – 2 જાન્યુ)",
+        fuSub: "નીચે સ્ટોલની વિગત ભરો અને સીધી WhatsApp લિંક અથવા 1-ટેપ કોપી મેસેજ બનાવો."
+      }
+    };
+
+    const PREP_ITEMS = {
+      en: [
+        "Set Lock-Screen QR Wallpaper (Rabari_Ganesh_Lockscreen_QR.png) on phone",
+        "Save Digital Card PDF on phone ready to forward on WhatsApp",
+        "Bookmark Google Sheet Lead Tracker on phone home screen",
+        "Fully charge phone + carry power bank & cable",
+        "Wear smart casual attire + carry small notebook & pen",
+        "Review 3 Instant Free Tips before entering Samsherpura venue"
+      ],
+      gu: [
+        "ફોનના લોક-સ્ક્રીન પર QR વોલપેપર (Rabari_Ganesh_Lockscreen_QR.png) સેટ કરો",
+        "WhatsApp પર શેર કરવા માટે Digital Card PDF ફોનમાં સેવ રાખો",
+        "ફોનની હોમ સ્ક્રીન પર Google Sheet Lead Tracker બુકમાર્ક કરો",
+        "ફોન ફુલ ચાર્જ કરો + પાવર બેંક અને કેબલ સાથે રાખો",
+        "સ્માર્ટ કેઝ્યુઅલ કપડાં પહેરો + નાની નોટબુક અને પેન સાથે રાખો",
+        "સમશેરપુરા જતાં પહેલાં 3 ફ્રી ટિપ્સ એકવાર વાંચી લો"
+      ]
+    };
+
+    const SCRIPT_STEPS = {
+      en: [
+        { step: "1. Genuine Opener", text: "Great setup! How long have you been in this business, and are most of your customers local or from outside Banaskantha?" },
+        { step: "2. Spot 1 Practical Tip", text: "Give 1 free tip tied to their answer — e.g. adding a Google Review QR stand on the counter or a WhatsApp quick-reply catalog." },
+        { step: "3. Bridge to Your Work", text: "I actually help businesses handle the digital side — Google Maps, logos/posters, lightweight websites, and WhatsApp automation — so you can focus on customers and sales." },
+        { step: "4. Low-Pressure Close", text: "Let's swap numbers on WhatsApp. I'll send you 1–2 quick ideas for your business after the summit — no charge for the suggestion." }
+      ],
+      gu: [
+        { step: "1. સરળ શરૂઆત (Opener)", text: "સરસ સ્ટોલ બનાવ્યો છે! તમે કેટલા સમયથી આ બિઝનેસ કરો છો, અને તમારા મોટાભાગના ગ્રાહકો લોકલ છે કે બનાસકાંઠા બહારથી પણ આવે છે?" },
+        { step: "2. 1 ફ્રી પ્રેક્ટિકલ ટિપ", text: "તેમના જવાબ મુજબ 1 ફ્રી આઇડિયા આપો — જેમ કે કાઉન્ટર પર ગૂગલ રિવ્યુ QR મૂકવો અથવા WhatsApp ઓટો-કેટલોગ સેટ કરવો." },
+        { step: "3. તમારી સેવાની ઓળખ", text: "હું બિઝનેસ માટે ડિજિટલ કામ સંભાળું છું — ગૂગલ મેપ્સ, લોગો/પોસ્ટર, વેબસાઇટ અને WhatsApp ઓટોમેશન — જેથી તમે પૂરું ધ્યાન ગ્રાહકો અને સેલ્સ પર આપી શકો." },
+        { step: "4. વિના દબાણે નંબર લો", text: "ચાલો WhatsApp પર નંબર એક્સચેન્જ કરીએ. સમિટ પછી હું તમારા બિઝનેસ માટે 1–2 ખાસ ડિજિટલ આઇડિયા ફ્રીમાં મોકલીશ." }
+      ]
+    };
+
+    const DEMO_PRODUCTS = [
+      { id: "p1", cat: "dairy", name: "Pure A2 Gir Cow Ghee (1L)", price: "Rs. 1,450", tag: "Best Seller" },
+      { id: "p2", cat: "dairy", name: "Fresh Desi Makkhan (500g)", price: "Rs. 380", tag: "Deesa Fresh" },
+      { id: "p3", cat: "agro", name: "Unjha Premium Jeera (1kg)", price: "Rs. 420", tag: "Wholesale" },
+      { id: "p4", cat: "agro", name: "Organic Cold-Pressed Groundnut Oil (5L)", price: "Rs. 1,150", tag: "Direct Farm" }
+    ];
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 2000);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("Copied to clipboard!")).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); showToast("Copied to clipboard!"); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function renderI18n() {
+      const dict = I18N[state.lang];
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.getElementById("btnLangEn").className = state.lang === "en"
+        ? "px-2.5 py-1 text-xs font-bold rounded-md bg-emerald-500 text-white transition"
+        : "px-2.5 py-1 text-xs font-bold rounded-md text-blue-100 hover:text-white transition";
+      document.getElementById("btnLangGu").className = state.lang === "gu"
+        ? "px-2.5 py-1 text-xs font-bold rounded-md bg-emerald-500 text-white transition"
+        : "px-2.5 py-1 text-xs font-bold rounded-md text-blue-100 hover:text-white transition";
+      renderPrepList();
+      renderScripts();
+      renderFollowUp();
+    }
+
+    function setTab(tab) {
+      state.tab = tab;
+      const map = { card: "panelCard", demos: "panelDemos", playbook: "panelPlaybook", followup: "panelFollowup" };
+      const btns = { card: "tabBtnCard", demos: "tabBtnDemos", playbook: "tabBtnPlaybook", followup: "tabBtnFollowup" };
+      Object.keys(map).forEach(k => {
+        document.getElementById(map[k]).classList.toggle("hidden", k !== tab);
+        document.getElementById(btns[k]).className = (k === tab ? "tab-active" : "tab-idle") + " py-2 px-2 rounded-lg text-xs sm:text-sm font-bold text-center transition";
+      });
+    }
+
+    function renderQr() {
+      const img = document.getElementById("qrImgDisplay");
+      const title = document.getElementById("qrTitle");
+      const desc = document.getElementById("qrDesc");
+      if (state.qrMode === "wa") {
+        img.src = QR_WA;
+        title.textContent = state.lang === "gu" ? "WhatsApp પર જોડાવા સ્કેન કરો" : "Scan to Chat on WhatsApp";
+        desc.textContent = state.lang === "gu"
+          ? "+91 6355684592 પર સીધી WhatsApp ચેટ ખુલશે અને ગોપાલક બિઝનેસ સમિટનો મેસેજ તૈયાર આવશે."
+          : "Opens a direct WhatsApp chat with +91 6355684592 and a pre-filled Gopalak Business Summit greeting.";
+        document.getElementById("btnQrWa").className = "px-3 py-1 text-xs font-bold rounded-md bg-emerald-600 text-white transition";
+        document.getElementById("btnQrVcard").className = "px-3 py-1 text-xs font-bold rounded-md text-slate-600 hover:text-slate-900 transition";
+      } else {
+        img.src = QR_VCARD;
+        title.textContent = state.lang === "gu" ? "કોન્ટેક્ટ સેવ કરવા સ્કેન કરો (vCard)" : "Scan to Save Contact (vCard)";
+        desc.textContent = state.lang === "gu"
+          ? "Rabari Ganesh નો ફોન નંબર, ઇમેઇલ અને ઇન્સ્ટાગ્રામ સીધા ફોન કોન્ટેક્ટમાં સેવ થશે."
+          : "Saves Rabari Ganesh's phone number, email, Deesa location, and Instagram directly into the phone's contacts.";
+        document.getElementById("btnQrVcard").className = "px-3 py-1 text-xs font-bold rounded-md bg-blue-700 text-white transition";
+        document.getElementById("btnQrWa").className = "px-3 py-1 text-xs font-bold rounded-md text-slate-600 hover:text-slate-900 transition";
+      }
+    }
+
+    function setDemoTab(d) {
+      state.demoTab = d;
+      const panes = { web: "demoPaneWeb", brand: "demoPaneBrand", maps: "demoPaneMaps", wa: "demoPaneWa" };
+      const btns = { web: "demoBtnWeb", brand: "demoBtnBrand", maps: "demoBtnMaps", wa: "demoBtnWa" };
+      Object.keys(panes).forEach(k => {
+        document.getElementById(panes[k]).classList.toggle("hidden", k !== d);
+        document.getElementById(btns[k]).className = (k === d ? "tab-active" : "tab-idle") + " py-2 px-2.5 rounded-xl text-xs font-bold transition";
+      });
+    }
+
+    function renderDemoProducts() {
+      const grid = document.getElementById("demoProductGrid");
+      const items = state.webCat === "all" ? DEMO_PRODUCTS : DEMO_PRODUCTS.filter(p => p.cat === state.webCat);
+      grid.innerHTML = items.map(p => {
+        const msg = encodeURIComponent("Namaste! I want to order: " + p.name + " (" + p.price + ")");
+        return `
+          <div class="border border-slate-200 rounded-xl p-3.5 flex flex-col justify-between gap-2 bg-slate-50/70">
+            <div>
+              <span class="inline-block text-[11px] font-bold text-blue-700 bg-blue-100 px-2 py-0.5 rounded-md mb-1">${p.tag}</span>
+              <div class="font-bold text-sm text-slate-900">${p.name}</div>
+              <div class="text-sm font-extrabold text-emerald-700 mt-0.5">${p.price}</div>
+            </div>
+            <a href="https://wa.me/916355684592?text=${msg}" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center items-center py-2 px-3 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition">Order on WhatsApp</a>
+          </div>
+        `;
+      }).join("");
+      ["All", "Dairy", "Agro"].forEach(c => {
+        const id = "cat" + c;
+        const active = state.webCat === c.toLowerCase();
+        document.getElementById(id).className = active
+          ? "px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-700 text-white"
+          : "px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700";
+      });
+    }
+
+    function renderBrandShowcase() {
+      const box = document.getElementById("brandShowcaseBox");
+      if (state.brandStyle === 1) {
+        box.innerHTML = `
+          <div class="navy-grad text-white rounded-2xl p-5 flex flex-col items-center justify-center text-center">
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-500 to-emerald-400 flex items-center justify-center text-2xl font-black mb-3 shadow-md">SB</div>
+            <div class="text-base font-extrabold tracking-wide">SHREE BANAS DAIRY</div>
+            <div class="text-xs text-blue-200 mt-1">Clean Vector Logo for Banners &amp; Packaging</div>
+          </div>
+          <div class="rounded-2xl border-2 border-blue-600 bg-gradient-to-br from-emerald-50 to-blue-50 p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block bg-blue-700 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-md mb-2">FESTIVAL POSTER SAMPLE</span>
+              <div class="text-lg font-extrabold text-slate-900">શુદ્ધ ગીર ગાયનું ઘી — સીધું ડીસાથી</div>
+              <p class="text-xs text-slate-700 mt-1">Ready-to-post Gujarati &amp; English graphics sized for Instagram, Facebook, and WhatsApp Status.</p>
+            </div>
+            <div class="mt-3 pt-2 border-t border-blue-200 text-xs font-bold text-emerald-800">Call / WhatsApp: +91 6355684592</div>
+          </div>
+        `;
+      } else {
+        box.innerHTML = `
+          <div class="bg-slate-900 text-white rounded-2xl p-5 flex flex-col items-center justify-center text-center">
+            <div class="w-16 h-16 rounded-full border-2 border-emerald-400 flex items-center justify-center text-xl font-black text-emerald-300 mb-3">RK</div>
+            <div class="text-base font-extrabold tracking-widest">RABARI KALA HUB</div>
+            <div class="text-xs text-slate-300 mt-1">Modern Ethnic Wear &amp; Handicraft Identity</div>
+          </div>
+          <div class="rounded-2xl border-2 border-emerald-600 bg-white p-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-md mb-2">SUMMIT OFFER CARD</span>
+              <div class="text-lg font-extrabold text-slate-900">નવું વેડિંગ અને ટ્રેડિશનલ કલેક્શન</div>
+              <p class="text-xs text-slate-600 mt-1">Consistent brand colors, clean typography, and direct WhatsApp catalog CTA on every post.</p>
+            </div>
+            <div class="mt-3 pt-2 border-t border-slate-200 text-xs font-bold text-blue-700">Visit Stall # &bull; Order Online</div>
+          </div>
+        `;
+      }
+      document.getElementById("brandStyle1").className = state.brandStyle === 1 ? "px-3 py-1 rounded-lg text-xs font-bold bg-slate-900 text-white" : "px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-700";
+      document.getElementById("brandStyle2").className = state.brandStyle === 2 ? "px-3 py-1 rounded-lg text-xs font-bold bg-slate-900 text-white" : "px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-700";
+    }
+
+    function renderMapsDemo() {
+      const box = document.getElementById("mapsPreviewCard");
+      if (state.mapsMode === "before") {
+        box.innerHTML = `
+          <div class="rounded-xl border border-red-200 bg-red-50/70 p-4 space-y-2">
+            <div class="text-sm font-extrabold text-red-800">Before: Unoptimized / Missing Google Profile</div>
+            <ul class="list-disc pl-5 text-xs sm:text-sm text-red-900 space-y-1">
+              <li>Shop does not appear when people search "near me" in Deesa / Banaskantha.</li>
+              <li>Missing phone number, wrong opening hours, and zero product photos.</li>
+              <li>0 reviews — new customers hesitate and call competitors instead.</li>
+            </ul>
+          </div>
+        `;
+        document.getElementById("mapsBeforeBtn").className = "px-3 py-1.5 text-xs font-bold rounded-md bg-red-600 text-white";
+        document.getElementById("mapsAfterBtn").className = "px-3 py-1.5 text-xs font-bold rounded-md text-slate-600";
+      } else {
+        box.innerHTML = `
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-base font-extrabold text-slate-900">Patel Agro &amp; Dairy Hub — Deesa</div>
+                <div class="text-xs font-bold text-emerald-700">4.9 ★ (64 Reviews) &bull; Verified Business &bull; Open Now</div>
+              </div>
+              <span class="text-xs font-bold bg-emerald-600 text-white px-2.5 py-1 rounded-lg">Top Local Result</span>
+            </div>
+            <ul class="list-disc pl-5 text-xs sm:text-sm text-emerald-950 space-y-1">
+              <li>Exact Google Maps pin + 1-tap Call, Directions, and WhatsApp links.</li>
+              <li>Clean shopfront &amp; product photos + updated categories &amp; hours.</li>
+              <li>Counter QR stand turns daily visitors into 5-star Google reviews.</li>
+            </ul>
+          </div>
+        `;
+        document.getElementById("mapsAfterBtn").className = "px-3 py-1.5 text-xs font-bold rounded-md bg-emerald-600 text-white";
+        document.getElementById("mapsBeforeBtn").className = "px-3 py-1.5 text-xs font-bold rounded-md text-slate-600";
+      }
+    }
+
+    function initWaBot() {
+      const log = document.getElementById("waChatLog");
+      log.innerHTML = `
+        <div class="bg-white border border-slate-200 rounded-xl p-2.5 max-w-[80%]">
+          <div class="text-[11px] font-bold text-slate-500">Customer</div>
+          <div>Namaste, rate list moklo.</div>
+        </div>
+        <div class="bg-emerald-100 border border-emerald-300 rounded-xl p-2.5 max-w-[88%] ml-auto">
+          <div class="text-[11px] font-bold text-emerald-800">Auto-Reply (0.5 sec)</div>
+          <div>Namaste! Welcome to our store. Reply with a number:<br><strong>1</strong> — Product Catalog &amp; Rates<br><strong>2</strong> — Shop Location (Google Maps)<br><strong>3</strong> — Wholesale / Bulk Inquiry</div>
+        </div>
+      `;
+    }
+
+    function sendWaBotOption(opt) {
+      const log = document.getElementById("waChatLog");
+      const replies = {
+        "1": { user: "1", bot: "Here is our latest catalog: A2 Gir Ghee Rs.1,450/L, Unjha Jeera Rs.420/kg. Reply with quantity to confirm!" },
+        "2": { user: "2", bot: "Our Shop Location: Main Market Road, Deesa, Banaskantha (Open 9 AM – 8 PM). Google Maps pin attached." },
+        "3": { user: "3", bot: "Thanks for bulk inquiry! Please share your city & required kg — our owner will call you back within 15 minutes." }
+      };
+      const r = replies[opt];
+      log.innerHTML += `
+        <div class="bg-white border border-slate-200 rounded-xl p-2.5 max-w-[75%]">
+          <div class="text-[11px] font-bold text-slate-500">Customer</div>
+          <div>${r.user}</div>
+        </div>
+        <div class="bg-emerald-100 border border-emerald-300 rounded-xl p-2.5 max-w-[88%] ml-auto">
+          <div class="text-[11px] font-bold text-emerald-800">Auto-Reply (Instant)</div>
+          <div>${r.bot}</div>
+        </div>
+      `;
+      log.scrollTop = log.scrollHeight;
+    }
+
+    function renderPrepList() {
+      const items = PREP_ITEMS[state.lang];
+      const container = document.getElementById("prepList");
+      container.innerHTML = items.map((text, idx) => `
+        <label class="flex items-start gap-3 p-2.5 rounded-xl border ${state.prepChecked[idx] ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'} cursor-pointer">
+          <input type="checkbox" data-prep-idx="${idx}" ${state.prepChecked[idx] ? 'checked' : ''} class="mt-0.5 w-4 h-4 accent-emerald-600 rounded">
+          <span class="${state.prepChecked[idx] ? 'line-through text-slate-400' : 'text-slate-800'}">${text}</span>
+        </label>
+      `).join("");
+      const done = state.prepChecked.filter(Boolean).length;
+      document.getElementById("prepProgress").textContent = done + " / " + items.length;
+    }
+
+    function renderScripts() {
+      const steps = SCRIPT_STEPS[state.lang];
+      const box = document.getElementById("scriptSteps");
+      box.innerHTML = steps.map((s, i) => `
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5 flex items-start justify-between gap-3">
+          <div>
+            <div class="text-xs font-extrabold text-blue-800 uppercase">${s.step}</div>
+            <p class="text-sm text-slate-800 mt-1 leading-relaxed">"${s.text}"</p>
+          </div>
+          <button type="button" data-copy-script="${i}" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 hover:border-blue-600 text-xs font-bold text-slate-700">Copy</button>
+        </div>
+      `).join("");
+    }
+
+    function renderFollowUp() {
+      const name = document.getElementById("inName").value.trim() || (state.lang === "gu" ? "[નામ]" : "[Name]");
+      const biz = document.getElementById("inBiz").value.trim() || (state.lang === "gu" ? "[સ્ટોલ/બિઝનેસ નામ]" : "[Stall/Business Name]");
+      const rawPhone = document.getElementById("inPhone").value.replace(/\D/g, "");
+      const service = document.getElementById("inService").value;
+      const detail = document.getElementById("inDetail").value.trim() || (state.lang === "gu" ? "તમારા સ્ટોલ કાઉન્ટર પર ગૂગલ રિવ્યુ QR અને WhatsApp કેટલોગ ઉમેરવો" : "adding your stall catalog to Google Maps + WhatsApp quick-replies");
+
+      let msg = "";
+      if (state.lang === "en") {
+        if (state.fuDay === "24") {
+          msg = `Namaste ${name} ji, great meeting you at the Gopalak Business Summit stall (${biz})! As promised, here is one quick idea that can help bring more customers: ${detail}.\n\nIf you'd like help setting up your ${service}, I'd be happy to do a quick 10-minute call this week.\n— Rabari Ganesh (+91 6355684592)`;
+        } else if (state.fuDay === "3") {
+          msg = `Namaste ${name} ji, hope post-summit work at ${biz} is going great! Following up on ${service}, I can share 2 simple options (Starter vs. Growth) with a clear timeline. Would tomorrow evening work for a 10-minute call?\n— Rabari Ganesh`;
+        } else {
+          msg = `Namaste ${name} ji, just checking in politely regarding ${service} for ${biz}. No rush at all — whenever you're ready to get started, just reply here and I'll be glad to help.\n— Rabari Ganesh (+91 6355684592)`;
+        }
+      } else {
+        if (state.fuDay === "24") {
+          msg = `નમસ્તે ${name} ભાઈ/બેન, ગોપાલક બિઝનેસ સમિટમાં તમારા સ્ટોલ (${biz}) પર મળીને ખૂબ આનંદ થયો! વચન મુજબ, વધુ ગ્રાહકો લાવવા માટે એક નાનો આઇડિયા: ${detail}.\n\nજો તમારે ${service} સેટઅપ માટે મદદ જોઈએ, તો આ અઠવાડિયે 10 મિનિટ વાત કરી શકીએ.\n— રબારી ગણેશ (+91 6355684592)`;
+        } else if (state.fuDay === "3") {
+          msg = `નમસ્તે ${name} ભાઈ/બેન, આશા છે કે ${biz} માં કામ સરસ ચાલતું હશે. ${service} માટે મારી પાસે 2 સરળ ઓપ્શન (Starter અને Growth) તૈયાર છે. શું આવતીકાલે સાંજે 10 મિનિટ કોલ પર વાત થઈ શકે?\n— રબારી ગણેશ`;
+        } else {
+          msg = `નમસ્તે ${name} ભાઈ/બેન, ${biz} ના ${service} માટે એક નાનો ફોલો-અપ મેસેજ. કોઈ ઉતાવળ નથી — જ્યારે પણ તમે શરૂ કરવા તૈયાર હોવ ત્યારે મેસેજ કરજો, હું ચોક્કસ મદદ કરીશ.\n— રબારી ગણેશ (+91 6355684592)`;
+        }
+      }
+
+      document.getElementById("fuPreview").textContent = msg;
+      document.getElementById("fuLangTag").textContent = state.lang === "gu" ? "ગુજરાતી" : "English";
+
+      const targetPhone = rawPhone.length === 10 ? "91" + rawPhone : (rawPhone.length > 10 ? rawPhone : "916355684592");
+      document.getElementById("fuWaDirectLink").href = "https://wa.me/" + targetPhone + "?text=" + encodeURIComponent(msg);
+
+      ["24", "3", "7"].forEach(d => {
+        document.getElementById("fuBtn" + d).className = (state.fuDay === d ? "tab-active" : "tab-idle") + " py-2 px-2 rounded-xl text-xs font-bold transition";
+      });
+    }
+
+    // Wire all controls
+    document.getElementById("btnLangEn").addEventListener("click", () => { state.lang = "en"; renderI18n(); renderQr(); });
+    document.getElementById("btnLangGu").addEventListener("click", () => { state.lang = "gu"; renderI18n(); renderQr(); });
+
+    document.getElementById("tabBtnCard").addEventListener("click", () => setTab("card"));
+    document.getElementById("tabBtnDemos").addEventListener("click", () => setTab("demos"));
+    document.getElementById("tabBtnPlaybook").addEventListener("click", () => setTab("playbook"));
+    document.getElementById("tabBtnFollowup").addEventListener("click", () => setTab("followup"));
+
+    document.getElementById("btnQrWa").addEventListener("click", () => { state.qrMode = "wa"; renderQr(); });
+    document.getElementById("btnQrVcard").addEventListener("click", () => { state.qrMode = "vcard"; renderQr(); });
+
+    document.getElementById("demoBtnWeb").addEventListener("click", () => setDemoTab("web"));
+    document.getElementById("demoBtnBrand").addEventListener("click", () => setDemoTab("brand"));
+    document.getElementById("demoBtnMaps").addEventListener("click", () => setDemoTab("maps"));
+    document.getElementById("demoBtnWa").addEventListener("click", () => setDemoTab("wa"));
+
+    document.getElementById("catAll").addEventListener("click", () => { state.webCat = "all"; renderDemoProducts(); });
+    document.getElementById("catDairy").addEventListener("click", () => { state.webCat = "dairy"; renderDemoProducts(); });
+    document.getElementById("catAgro").addEventListener("click", () => { state.webCat = "agro"; renderDemoProducts(); });
+
+    document.getElementById("brandStyle1").addEventListener("click", () => { state.brandStyle = 1; renderBrandShowcase(); });
+    document.getElementById("brandStyle2").addEventListener("click", () => { state.brandStyle = 2; renderBrandShowcase(); });
+
+    document.getElementById("mapsBeforeBtn").addEventListener("click", () => { state.mapsMode = "before"; renderMapsDemo(); });
+    document.getElementById("mapsAfterBtn").addEventListener("click", () => { state.mapsMode = "after"; renderMapsDemo(); });
+
+    document.getElementById("waOpt1").addEventListener("click", () => sendWaBotOption("1"));
+    document.getElementById("waOpt2").addEventListener("click", () => sendWaBotOption("2"));
+    document.getElementById("waOpt3").addEventListener("click", () => sendWaBotOption("3"));
+    document.getElementById("waResetBtn").addEventListener("click", initWaBot);
+
+    document.getElementById("prepList").addEventListener("change", (e) => {
+      const idx = e.target.getAttribute("data-prep-idx");
+      if (idx !== null) {
+        state.prepChecked[Number(idx)] = e.target.checked;
+        renderPrepList();
+      }
+    });
+
+    document.getElementById("scriptSteps").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-copy-script]");
+      if (btn) {
+        const idx = Number(btn.getAttribute("data-copy-script"));
+        copyText(SCRIPT_STEPS[state.lang][idx].text);
+      }
+    });
+
+    document.getElementById("fuBtn24").addEventListener("click", () => { state.fuDay = "24"; renderFollowUp(); });
+    document.getElementById("fuBtn3").addEventListener("click", () => { state.fuDay = "3"; renderFollowUp(); });
+    document.getElementById("fuBtn7").addEventListener("click", () => { state.fuDay = "7"; renderFollowUp(); });
+
+    ["inName", "inBiz", "inPhone", "inService", "inDetail"].forEach(id => {
+      document.getElementById(id).addEventListener("input", renderFollowUp);
+      document.getElementById(id).addEventListener("change", renderFollowUp);
+    });
+
+    document.getElementById("fuCopyBtn").addEventListener("click", () => {
+      copyText(document.getElementById("fuPreview").textContent);
+    });
+
+    // Initial render
+    renderI18n();
+    renderQr();
+    renderDemoProducts();
+    renderBrandShowcase();
+    renderMapsDemo();
+    initWaBot();
+  </script>
+</body>
+</html>
